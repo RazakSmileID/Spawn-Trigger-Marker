@@ -7,24 +7,39 @@
 	},
 	"id": "razaksmileid.spawn-trigger-marker",
 	"name": "Spawn Trigger Marker",
-	"version": "v1.0.0",
+	"version": "v1.0.1",
 	"developer": "RazakSmileID",
-	"description": "Shows a blue circle on triggers that have <cy>Spawn Triggered</c> checked, so you can tell them apart in the editor.",
-	"tags": ["editor", "utility", "interface"],
+	"description": "Draws a cyan ring around triggers that have <cy>Spawn Triggered</c> checked, so you can tell them apart in the editor.",
+	"tags": [
+		"editor",
+		"utility",
+		"interface"
+	],
 	"settings": {
-		"marker-color": {
+		"ring-color": {
 			"type": "color",
-			"name": "Circle color",
-			"description": "Color of the circle shown on spawn triggered triggers.",
-			"default": "#3399FF"
+			"name": "Ring color",
+			"description": "Color of the ring drawn around spawn triggered triggers.",
+			"default": "#00FFFF"
 		},
-		"marker-size": {
+		"ring-scale": {
 			"type": "float",
-			"name": "Circle size",
-			"description": "Radius of the circle (in editor units).",
-			"default": 5.0,
-			"min": 2.0,
-			"max": 15.0,
+			"name": "Ring size",
+			"description": "Size of the ring relative to the trigger. 1 = same size as the trigger.",
+			"default": 1.2,
+			"min": 0.6,
+			"max": 3.0,
+			"control": {
+				"slider": true
+			}
+		},
+		"ring-thickness": {
+			"type": "float",
+			"name": "Ring thickness",
+			"description": "Thickness of the ring line (editor units).",
+			"default": 1.5,
+			"min": 0.5,
+			"max": 5.0,
 			"control": {
 				"slider": true
 			}
