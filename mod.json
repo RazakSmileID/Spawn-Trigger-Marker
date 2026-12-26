@@ -1,0 +1,33 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091"
+	},
+	"id": "razaksmileid.spawn-trigger-marker",
+	"name": "Spawn Trigger Marker",
+	"version": "v1.0.0",
+	"developer": "RazakSmileID",
+	"description": "Shows a blue circle on triggers that have <cy>Spawn Triggered</c> checked, so you can tell them apart in the editor.",
+	"tags": ["editor", "utility", "interface"],
+	"settings": {
+		"marker-color": {
+			"type": "color",
+			"name": "Circle color",
+			"description": "Color of the circle shown on spawn triggered triggers.",
+			"default": "#3399FF"
+		},
+		"marker-size": {
+			"type": "float",
+			"name": "Circle size",
+			"description": "Radius of the circle (in editor units).",
+			"default": 5.0,
+			"min": 2.0,
+			"max": 15.0,
+			"control": {
+				"slider": true
+			}
+		}
+	}
+}
