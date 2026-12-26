@@ -103,7 +103,7 @@ class $modify(SpawnMarkLayer, LevelEditorLayer) {
             }
 
             auto size = obj->getScaledContentSize();
-            if (size.width <= 0.f || size.height <= 0.f) size = {30.f, 30.f};
+            if (size.width <= 0.f || size.height <= 0.f) size = CCSize(30.f, 30.f);
 
             // pojok kanan atas trigger
             const CCPoint offset = {
